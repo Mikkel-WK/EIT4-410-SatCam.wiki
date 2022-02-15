@@ -35,6 +35,8 @@ Ellers skal vi vælge et helt andet kamera med et andet interface. Nick har give
 [Zynq video board](https://github.com/antmicro/zynq-video-board)
 - Et carrier board beregnet til video til Mars FPGA moduler (Mars FPGA er et SO-DIMM board som kræver et carrier board).
 
+//Stephan
+
 ## Zynqberry
 Zynqberryen er nice fordi den har pinkompatibel interface, som formenligt også sikre impedansen, hvorfor vi undgår ovenstående. Problemet er så at vi skal source resten af de nødvendige komponenter og lodde på (doable) så vi f.eks. også kan få ethernet interface op at køre.
 
