@@ -1,7 +1,20 @@
 # Milestones for projektet
 
 ## Bestil hardware
+1. [x] Bestilling af FPGA (ZynqBerryZero)
+2. [x] Bestilling af Kamera modul (Arducam 21MP IMX230).
+
+## Modtage hardware
+1. [ ] FPGA
+2. [ ] Kamera
+
+## FPGA opstart
+1. [ ] Download Vivado IDE og installer
+2. [ ] Få IDE til at køre og compile et hello world .
+3. [ ] Programmer FPGA og demonstrer Hello world.
+4. [ ] Interface on board ram på dev board.
+
+## µC Opstart
 
 ## Interface kamera
-1. [ ] Undersøg tilgange, IP'er
-2. [x] Færdigør milestone
+1. [ ] Undersøg mulige IP'er eller interfaces.
