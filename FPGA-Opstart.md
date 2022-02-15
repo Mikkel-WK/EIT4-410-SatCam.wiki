@@ -25,20 +25,20 @@ begin
 end behaviour;
 ```
 
-**GHDL-analyse**
+**GHDL-analyse**:
 Koden analyseres først. Som argument gives alle de VHDL-filer der indgår i projektet. Dette indebærer analyse af korrekt syntaks og genering af en tilsvarende objekt-fil, *.o, for hver VHDL-fil.
 ```bash
 > ghdl -a heartbeat.vhdl
 ```
 
-**GHDL-elaboration**
+**GHDL-elaboration**:
 På Linux linker dette trin resultatet fra forrige trin, og laver en executable. (Dette er ikke testet, men efter sigende kan dette trin springes over på Windows.)
 ```bash
 # ghdl -e <top-unit>
 > ghdl -e heartbeat
 ```
 
-**Kørsel af GHDL**
+**Kørsel af GHDL**:
 Her køres den genererede executable. Hvis der er [report](https://insights.sigasi.com/tech/vhdl-assert-and-report/)-instruktioner i VHDL-testbenchen vil disse outputtes nu. Det er her også muligt at outputte waveform-filer som kan vises i eksempelvis GTKWave.
 ```bash
 # ghdl -r <top-unit> --wave=out.ghw
