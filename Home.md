@@ -15,6 +15,10 @@
 4. [ ] Interface on board ram på dev board.
 
 ## µC Opstart
+1. [ ] Find IDE til mikrocontroller og muligvis tilhørende toolchain/biblioteker.
+2. [ ] Compile et hello world program.
+
+3. [ ] Flash mikrocontroller.
 
 ## Interface kamera
 1. [ ] Undersøg mulige IP'er eller interfaces.
