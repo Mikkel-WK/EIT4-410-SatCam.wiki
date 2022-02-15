@@ -1,7 +1,7 @@
 ## Simulering af VHDL (GHDL og GTKWave)
 [GHDL](https://github.com/ghdl/ghdl) kan benyttes til analyse/kompilering/simulering af VHDL-kode. GHDL kan outputte waveforms, som blandt andet kan visualiseres i GTKWave.
 
-Et simpelt heartbeat-eksempel, `heartbeat.vhdl`. *Dette setup uden en testbench er ikke optimalt, da testen kører forevigt, medmindre den manuelt stoppes med CTRL+C*.
+Et simpelt heartbeat-eksempel, `heartbeat.vhdl`. *Dette setup uden en testbench er ikke optimalt, da testen kører for evigt, medmindre den manuelt stoppes med CTRL+C*.
 ```vhdl
 library ieee;
 use ieee.std_logic_1164.all;
