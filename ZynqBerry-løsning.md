@@ -16,3 +16,5 @@ Mangler følgende komponenter:
 - 15 pin ZIF/FPC/FFC connector.
 - Ethernet-USB phy
 - Ethernet stik.
+
+Schematic mm. findes her: [ZynqBerry resource download](https://shop.trenz-electronic.de/en/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/special/TE0726/REV03/Documents)
