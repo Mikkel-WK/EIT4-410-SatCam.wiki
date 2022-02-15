@@ -1,6 +1,7 @@
-Welcome to the EIT4-410-SatCam wiki!
+# Milestones for projektet
 
-# Header
+## Bestil hardware
 
-## Subheader
-Stephan + Mikkel
+## Interface kamera
+1. [ ] Undersøg tilgange, IP'er
+2. [x] Færdigør milestone
