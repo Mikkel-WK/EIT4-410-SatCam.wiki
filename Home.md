@@ -12,7 +12,8 @@
 1. [ ] Download Vivado IDE og installer
 2. [ ] Få IDE til at køre og compile et hello world .
 3. [ ] Programmer FPGA og demonstrer Hello world.
-4. [ ] Interface on board ram på dev board.
+4. [ ] Få simulering af VHDL til at virke.
+5. [ ] Interface on board ram på dev board.
 
 ## µC Opstart
 1. [ ] Find IDE til mikrocontroller og muligvis tilhørende toolchain/biblioteker.
