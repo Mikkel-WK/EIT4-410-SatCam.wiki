@@ -9,6 +9,9 @@ Kilde: [Analog AN-1337](https://www.analog.com/media/en/technical-documentation/
  
 //Stephan
 
+# Protokol og implementation
+[PG232 - MIPI CSI-2 Rx product guide fra Xilinx](https://www.xilinx.com/support/documentation/ip_documentation/mipi_csi2_rx_subsystem/v5_1/pg232-mipi-csi2-rx.pdf)
+
 # Arducam Pivarity 21MP
 Pin compatibel med Raspberry PI CSI connector (15 pin ZIF/FPC/FFC connector).
 Pinout kan findes her: [Raspberry Pi Camera pinout](https://www.arducam.com/raspberry-pi-camera-pinout/)
