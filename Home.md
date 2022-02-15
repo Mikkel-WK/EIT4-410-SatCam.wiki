@@ -22,3 +22,6 @@
 
 ## Interface kamera
 1. [ ] Undersøg mulige IP'er eller interfaces.
+
+## Power Budget
+1. [ ] Planlægning af nødvendigt strømforbrug for operation.
