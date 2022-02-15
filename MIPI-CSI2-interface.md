@@ -6,11 +6,29 @@ MIPI interfacet består af differentielle par, som har følgende krav til impeda
 - 100 Ohm differentielt.
 
 Kilde: [Analog AN-1337](https://www.analog.com/media/en/technical-documentation/application-notes/an-1337.pdf)
+ 
+//Stephan
 
 # Arducam Pivarity 21MP
 Pin compatibel med Raspberry PI CSI connector (15 pin ZIF/FPC/FFC connector).
 Pinout kan findes her: [Raspberry Pi Camera pinout](https://www.arducam.com/raspberry-pi-camera-pinout/)
 
 Specifikationer for modulet kan findes her: [Pivarity IMX230 21MP](https://www.arducam.com/docs/cameras-for-raspberry-pi/pivariety/21mp-imx230-pivariety-motorized-focus-camera-module/#3-hardware)
+
+//Stephan
+
+# VHDL implementation
+Her er nogle mulige VHDL implementation af MIPI CSI2.
+[CSI2Rx](https://github.com/gatecat/CSI2Rx)
+
+//Stephan
+
+# Åbne spørgsmål
+Nogle åbne punkter som kan påvirkes af køb/valg af hardware:
+## Breadboard implementation
+Fusker vi noget breadboard implementation sammen kan vi risikere at det digitale MIPI interface degradere signalet så meget at vi kan få fx. timingsproblemer pga. fx. reflektioner. 
+(Imo) bør vi presse på for at få enten ZynqBerry'en bestilt hjem og købe en konnektor vi selv lodder på eller også vælge et development board med et interface som er pinkompatibel med kamera.
+## Zynqberry
+Zynqberryen er nice fordi den har pinkompatibel interface, som formenligt også sikre impedansen, hvorfor vi undgår ovenstående. Problemet er så at vi skal source resten af de nødvendige komponenter og lodde på (doable) så vi f.eks. også kan få ethernet interface op at køre.
 
 //Stephan
