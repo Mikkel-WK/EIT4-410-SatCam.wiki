@@ -39,7 +39,7 @@ På Linux linker dette trin resultatet fra forrige trin, og laver en executable.
 ```
 
 **Kørsel af GHDL**
-Her køres den genererede executable. Hvis der er `[report](https://insights.sigasi.com/tech/vhdl-assert-and-report/)`-instruktioner i VHDL-testbenchen vil disse outputtes nu. Det er her også muligt at outputte waveform-filer som kan vises i eksempelvis GTKWave.
+Her køres den genererede executable. Hvis der er [report](https://insights.sigasi.com/tech/vhdl-assert-and-report/)-instruktioner i VHDL-testbenchen vil disse outputtes nu. Det er her også muligt at outputte waveform-filer som kan vises i eksempelvis GTKWave.
 ```bash
 # ghdl -r <top-unit> --wave=out.ghw
 > ghdl -r heartbeat --wave=out.ghw
