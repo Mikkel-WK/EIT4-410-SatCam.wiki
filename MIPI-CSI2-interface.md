@@ -27,8 +27,14 @@ Her er nogle mulige VHDL implementation af MIPI CSI2.
 # Åbne spørgsmål
 Nogle åbne punkter som kan påvirkes af køb/valg af hardware:
 ## Breadboard implementation
-Fusker vi noget breadboard implementation sammen kan vi risikere at det digitale MIPI interface degradere signalet så meget at vi kan få fx. timingsproblemer pga. fx. reflektioner. 
+Fusker vi noget breadboard implementation sammen kan vi risikere at det digitale MIPI interface degradere signalet så meget at vi kan få fx. timingsproblemer pga. fx. reflektioner (dog mente JDN ikke det var et problem). 
 (Imo) bør vi presse på for at få enten ZynqBerry'en bestilt hjem og købe en konnektor vi selv lodder på eller også vælge et development board med et interface som er pinkompatibel med kamera.
+Ellers skal vi vælge et helt andet kamera med et andet interface. Nick har givet nogle forslag til nogle FPGA løsninger der kunne understøtte det valg:
+[Arty](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board/)
+- Bruger PMOD interface til kamera, dvs. vi skal have et andet kamera.
+[Zynq video board](https://github.com/antmicro/zynq-video-board)
+- Et carrier board beregnet til video til Mars FPGA moduler (Mars FPGA er et SO-DIMM board som kræver et carrier board).
+
 ## Zynqberry
 Zynqberryen er nice fordi den har pinkompatibel interface, som formenligt også sikre impedansen, hvorfor vi undgår ovenstående. Problemet er så at vi skal source resten af de nødvendige komponenter og lodde på (doable) så vi f.eks. også kan få ethernet interface op at køre.
 
