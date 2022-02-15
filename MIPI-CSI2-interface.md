@@ -19,6 +19,7 @@ Specifikationer for modulet kan findes her: [Pivarity IMX230 21MP](https://www.a
 
 # VHDL implementation
 Her er nogle mulige VHDL implementation af MIPI CSI2.
+
 [CSI2Rx](https://github.com/gatecat/CSI2Rx)
 
 //Stephan
