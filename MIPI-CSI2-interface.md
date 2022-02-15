@@ -34,6 +34,8 @@ Ellers skal vi vælge et helt andet kamera med et andet interface. Nick har give
 - Bruger PMOD interface til kamera, dvs. vi skal have et andet kamera.
 [Zynq video board](https://github.com/antmicro/zynq-video-board)
 - Et carrier board beregnet til video til Mars FPGA moduler (Mars FPGA er et SO-DIMM board som kræver et carrier board).
+[Zybo](https://digilent.com/shop/zybo-z7-zynq-7000-arm-fpga-soc-development-board/)
+- Et FPGA development board med MIPI-CSI interface/konnektor (pin kompatibilitet er ikke undersøgt)
 
 //Stephan
 
