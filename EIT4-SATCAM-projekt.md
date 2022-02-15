@@ -1,3 +1,7 @@
+# Indledning
+
+Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kameramodul til AAU CUBESAT. Dette indebærer blandt andet løbende "aha-oplevelser", implementeringsdetaljer og test og simulering af modulet.
+
 # Milestones for projektet
 
 ## Bestil hardware
