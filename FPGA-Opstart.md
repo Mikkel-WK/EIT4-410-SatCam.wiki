@@ -25,13 +25,13 @@ begin
 end behaviour;
 ```
 
-**GHDL-analyse**:
+### GHDL-analyse
 Koden analyseres først. Som argument gives alle de VHDL-filer der indgår i projektet. Dette indebærer analyse af korrekt syntaks og genering af en tilsvarende objekt-fil, *.o, for hver VHDL-fil.
 ```bash
 > ghdl -a heartbeat.vhdl
 ```
 
-**GHDL-elaboration**:
+### GHDL-elaboration
 På Linux linker dette trin resultatet fra forrige trin, og laver en executable. (Dette er ikke testet, men efter sigende kan dette trin springes over på Windows.)
 ```bash
 # ghdl -e <top-unit>
@@ -44,3 +44,13 @@ Her køres den genererede executable. Hvis der er [report](https://insights.siga
 # ghdl -r <top-unit> --wave=out.ghw
 > ghdl -r heartbeat --wave=out.ghw
 ```
+
+## Simulering af VHDL (Vivado, første simple forsøg)
+Her testes samme heartbeat-eksempel som i GHDL/GTKWave-forsøget. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
+
+### Start simulering:
+Ude i "Flow Navigatoren" til venstre, under menuen "Simulation", trykkes der på "Run Simulation".
+
+
+## Simulering af VHDL (Vivado, andet lidt mere indviklede forsøg)
+Her testes. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
