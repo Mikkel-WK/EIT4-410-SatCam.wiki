@@ -1,3 +1,12 @@
+## Modificering af constraints i Vivado
+Et design skal først syntetiseres, hvorefter man har mulighed for at "Open Implemented Design" - enten ved den popup der dukker op, eller ude i "Flow Navigatoren". Her kan constraints modificeres, herunder pin-mappings. Her er det vigtigt at huske at definere den korrekte I/O STD for de forskellige pins (tjek databladet eller schematics for det specifikke board). For en Digilent CMOD A7 er den korrekte indstilling LVCMOS33.  Herefter skal designet implementeres igen ved at trykke på "Run Implementation" ude i Flow Navigatoren.
+
+For en oversigt over hvad Vivado arbejder på, kan det være en fordel at åbne `Window > Design Runs`-vinduet.
+
+## Programmering af board
+Hardware Manageren findes ude i bunden af Flow Navigatoren. Her skal man først vælge sit target ved at trykke på "Open Target". I første omgang kan man forsøge at "Auto Connect" og lade Vivado detektere boardet. Hvis dette ikke fungerer, kan man i stedet trykke på "Open New Target", hvor man bliver ført gennem en wizard.
+Herefter kan boardet programmeres ved at trykke på "Program Device"-knappen under Open Target i Flow Navigatoren.
+
 ## Simulering af VHDL (GHDL og GTKWave)
 [GHDL](https://github.com/ghdl/ghdl) kan benyttes til analyse/kompilering/simulering af VHDL-kode. GHDL kan outputte waveforms, som blandt andet kan visualiseres i GTKWave.
 
@@ -48,9 +57,16 @@ Her køres den genererede executable. Hvis der er [report](https://insights.siga
 ## Simulering af VHDL (Vivado, første simple forsøg)
 Her testes samme heartbeat-eksempel som i GHDL/GTKWave-forsøget. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
 
-### Start simulering:
+### Start simulering
 Ude i "Flow Navigatoren" til venstre, under menuen "Simulation", trykkes der på "Run Simulation".
 
 
 ## Simulering af VHDL (Vivado, andet lidt mere indviklede forsøg)
-Her testes. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
+Her testes en kreds, der tæller fra 0 til 60 og ned til 0 igen og viser den nuværende værdi i bieær på en række LED'er. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
+
+```vhdl
+```
+
+Testbenchen omkring denne kreds er
+```vhdl
+```
