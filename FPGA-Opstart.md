@@ -70,3 +70,5 @@ Her testes en kreds, der tæller fra 0 til 60 og ned til 0 igen og viser den nuv
 Testbenchen omkring denne kreds er
 ```vhdl
 ```
+
+Lav et RTL-projekt (register-transfer level). Lav Block Diagram ude i Flow Navigatoren. Add sources -> lav VHDL-filer, både til top-level entity og en testbench. Højreklik på diagram-området og klik "Add module", og tilføj begge de oprettede moduler. Forbind modulerne. Højreklik på diagrammet i menuen ude til venstre og tryk "Create HDL Wrapper" og "Let Vivado manage wrapper and auto-update". Højreklik på "Simulation" i Flow Navigatoren og gå ind på "Simulation Settings". Her indstilles "Simulation top module name" til den netop oprettede HDL-wrapper. Nu trykkes der på "Run Simulation" i Flow Navigatoren.
