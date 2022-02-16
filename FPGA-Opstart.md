@@ -62,7 +62,7 @@ Ude i "Flow Navigatoren" til venstre, under menuen "Simulation", trykkes der på
 
 
 ## Simulering af VHDL (Vivado, andet lidt mere indviklede forsøg)
-Her testes en kreds, der tæller fra 0 til 60 og ned til 0 igen og viser den nuværende værdi i bieær på en række LED'er. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
+Her testes en kreds, der tæller fra 0 til 60 og ned til 0 igen og viser den nuværende værdi i binær på en række LED'er. Target-boardet er en Digilent CMOD A7 (Xilinx Artix XC7A35TCPG236-1).
 
 ```vhdl
 ```
