@@ -5,7 +5,7 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 # Milestones for projektet
 
 ## Bestil hardware
-1. [x] Bestilling af FPGA (ZynqBerryZero)
+1. [x] Bestilling af FPGA (ZynqBerry)
 2. [x] Bestilling af Kamera modul (Arducam 21MP IMX230).
 
 ## Modtage hardware
