@@ -35,6 +35,8 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 
 3. [ ] Flash mikrocontroller.
 
+4. [ ] Hvilken slags Housekeeping kan forventes.
+
 ## Interface kamera
 1. [ ] Undersøg mulige IP'er eller interfaces.
 2. [ ] Få RAW billede data overført til FPGA
