@@ -4,6 +4,14 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 
 # Milestones for projektet
 
+## Problem og indledning
+1. [ ] Lav case for problem
+2. [ ] Komprimering Generelt
+3. [ ] Komprimering Specifikt :) ???
+4. [ ] MIPI
+5. [ ] CANBUS
+6. [ ] CSP
+
 ## Bestil hardware
 1. [x] Bestilling af FPGA (ZynqBerry)
 2. [x] Bestilling af Kamera modul (Arducam 21MP IMX230).
