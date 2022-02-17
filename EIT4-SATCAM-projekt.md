@@ -12,7 +12,7 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 5. [ ] CANBUS
 6. [ ] CSP
 
-## [ ] Funktionelle krav
+## Funktionelle krav
 
 ## Bestil hardware
 1. [x] Bestilling af FPGA (ZynqBerry)
