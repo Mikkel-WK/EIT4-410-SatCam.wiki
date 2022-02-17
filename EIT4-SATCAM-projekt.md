@@ -36,6 +36,8 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 3. [ ] Flash mikrocontroller.
 
 4. [ ] Hvilken slags Housekeeping kan forventes.
+5. [ ] CSP implementering i simpel Eksempel
+
 
 ## Interface kamera
 1. [ ] Undersøg mulige IP'er eller interfaces.
@@ -43,6 +45,7 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 3. [ ] Find ud af hvor vi starter med at lave komprimering
 4. [ ] Tag et billede og overfør det til et eller andet der kan vise det
 5. [ ] Film ????
+
 
 
 ## Power Budget
