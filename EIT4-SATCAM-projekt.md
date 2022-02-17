@@ -13,10 +13,10 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 2. [ ] Kamera
 
 ## FPGA opstart
-1. [ ] Download Vivado IDE og installer
-2. [ ] Få IDE til at køre og compile et hello world .
-3. [ ] Programmer FPGA og demonstrer Hello world.
-4. [ ] Få simulering af VHDL til at virke.
+1. [X] Download Vivado IDE og installer
+2. [X] Få IDE til at køre og compile et hello world .
+3. [X] Programmer FPGA og demonstrer Hello world.
+4. [X] Få simulering af VHDL til at virke.
 5. [ ] Interface on board ram på dev board.
 
 ## µC Opstart
@@ -27,6 +27,11 @@ Denne wiki er et forsøg på at dokumentere processen bag udviklingen af et kame
 
 ## Interface kamera
 1. [ ] Undersøg mulige IP'er eller interfaces.
+2. [ ] Få RAW billede data overført til FPGA
+3. [ ] Find ud af hvor vi starter med at lave komprimering
+4. [ ] Tag et billede og overfør det til et eller andet der kan vise det
+5. [ ] Film ????
+
 
 ## Power Budget
 1. [ ] Planlægning af nødvendigt strømforbrug for operation.
