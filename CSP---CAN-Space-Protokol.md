@@ -1,7 +1,10 @@
 CAN Space Protokol (CSP) er en protokol designet til brug med Cubesats - både internet mellem submoduler og mellem satellit og jordstation. 
 Understøtter flere fysiske lag end blot CAN, men første MAC driver blev udviklet til CAN, deraf navnet.
 
-[Kilde](https://github.com/aausat/libcsp/blob/master/doc/history.md) 
+Der findes en del info på aausat's github, men der er også på den externe "officielle" libcsp side. Som nu kører version 2.
+
+[AAUSat CSP history](https://github.com/aausat/libcsp/blob/master/doc/history.md) 
+[Libcsp](https://github.com/libcsp/libcsp)
 
 /Stephan
 
