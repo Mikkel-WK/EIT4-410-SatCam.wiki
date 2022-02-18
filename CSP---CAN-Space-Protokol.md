@@ -3,7 +3,8 @@ Understøtter flere fysiske lag end blot CAN, men første MAC driver blev udvikl
 
 Der findes en del info på aausat's github, men der er også på den externe "officielle" libcsp side. Som nu kører version 2.
 
-[AAUSat CSP history](https://github.com/aausat/libcsp/blob/master/doc/history.md) 
+[AAUSat CSP history](https://github.com/aausat/libcsp/blob/master/doc/history.md)
+ 
 [Libcsp](https://github.com/libcsp/libcsp)
 
 /Stephan
