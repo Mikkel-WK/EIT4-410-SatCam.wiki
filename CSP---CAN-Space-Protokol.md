@@ -14,6 +14,6 @@ Har funktionalitet på alle lag af TCP/IP modellen:
 Ikke indeholdt i selve libcsp implementationen - dette skal man selv skrive (dog findes der fx CAN, i2C og UART til nogle drivers).
 
 ## Lag 2 - MAC ifc
-Relativt simpelt lag. Indeholder funktionaliteterne til at RX/TX op til driveren og routing tabel med info om mulige destinationer.
+Relativt simpelt lag. Indeholder funktionaliteterne til at RX/TX op til driveren og routing tabel.
 
-## Lag 3 - 
+## Lag 3 - Netw
