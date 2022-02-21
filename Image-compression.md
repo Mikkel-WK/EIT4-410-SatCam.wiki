@@ -1,4 +1,4 @@
-#Image compression in MatLab
+# Image compression in MatLab
 Text TBD
 ```matlab
 clear all, close all, clc
